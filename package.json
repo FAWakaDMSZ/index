@@ -1,0 +1,12 @@
+{
+  "name": "dpm-fh-unmer-malang",
+  "version": "1.0.0",
+  "description": "Kepengurusan DPM-FH UNMER Malang 2026/2027",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  }
+}
